@@ -1,12 +1,12 @@
 # Initiatives
-Login and registration: This initiative aims to create a user-friendly and secure login and registration system to access AI-related content for different types of users.
+Login and registration: As a user I want to be able to register or login to the AI-related content.
 
 ## Epic 1 - Registration 
-This epic focuses on making the registration features that users require to seamlessly register an account in an intuitive and user-friendly way.
+As a new user, Vincent wants to register an account in an intuitive and user-friendly way.
 
 ### User Story 1:
 As a new user, Vincent needs a registration form with fields for his email, name, and password so he can create an account.
-#### Feature :
+#### Feature:
 A form with real-time validation for email format and password strength.
 #### Acceptance Criteria:
 Email format validation (e.g., vincent@yahoo.com). Password validation: Minimum 8 characters, one uppercase letter, one number, and one special character. Form cannot be submitted unless all fields are valid.
@@ -19,7 +19,7 @@ Email service to send confirmation with a link that expires after 24 hours.
 Confirmation email is sent within 5 minutes of registration. The confirmation link expires after 24 hours. Account remains inactive until confirmed via email.
 
 ### User Story 3:
-As a user, Amanda wants helpful error messages if she fill out the form incorrectly.
+As a user, Amanda wants helpful error messages if she fills out the form incorrectly.
 #### Feature:
 Real-time error prompts for incomplete or incorrect fields.
 #### Acceptance Criteria:
